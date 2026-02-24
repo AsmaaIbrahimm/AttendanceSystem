@@ -1,0 +1,5 @@
+{
+  "name": "Modern Auth System",
+  "description": "A professional authentication system with login and sign-up flows, including email verification.",
+  "requestFramePermissions": []
+}
